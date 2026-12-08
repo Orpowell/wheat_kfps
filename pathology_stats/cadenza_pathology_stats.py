@@ -28,7 +28,7 @@ Cadenza0896 = [5,5,5,4,3,6,4,6,6,4]
 
 
 data = [Cadenza,Kronos,Cadenza1637,Cadenza0723,Cadenza1617,Cadenza0911,Cadenza2030,Cadenza0346,Cadenza1269,Cadenza0896]
-labels = ['Cadenza','Kronos','Cadenza1637','Cadenza0723','Cadenza1617','Cadenza0911','Cadenza2030','Cadenza0346','Cadenza1269','Cadenza0896']
+labels = ['Cadenza','Kronos','M1','M2','M3','M4','M5','M6','M7','M8']
 
 groups = dict(zip(labels, data))
 
@@ -76,12 +76,9 @@ for idx, (g1, g2, pval, bool_diff) in enumerate(sig_pairs):
 
 plt.text(0-0.1, max(groups['Cadenza']) + 0.25, 'a')
 
-   
-
 ax.set_xticks(x_pos)
 ax.set_xticklabels(names)
 ax.set_ylim(0,6.05)
-plt.xticks(rotation=45, ha='right')
 ax.set_ylabel('Disease Scores')
 ax.spines[['top', 'right']].set_visible(False)
 plt.tight_layout()
